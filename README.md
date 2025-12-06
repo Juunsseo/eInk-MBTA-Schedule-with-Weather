@@ -1,1 +1,1 @@
-# eInk-MBTA-Weather-Display
+# eInk-MBTA-Schedule-with-Weather
